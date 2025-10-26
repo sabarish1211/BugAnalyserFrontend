@@ -3,7 +3,7 @@ import axios from "axios";
 
 // Load the base URL from the environment variable, fallback to localhost if undefined
 const axiosInstance = axios.create({
-  baseURL: process.env.REACT_APP_API_BASE_URL || "http://localhost:9090",
+  baseURL: import.meta.env.VITE_API_BASE_URL || "http://localhost:9090",
 });
 
 // Interceptor to attach JWT token before every request
